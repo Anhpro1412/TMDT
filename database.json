@@ -1,0 +1,204 @@
+{
+  "book-room": [],
+  "rooms": [
+    {
+      "id": "fccf",
+      "name": "Phong 1 ",
+      "quantityBed": 1,
+      "util": [
+        "Wifi"
+      ],
+      "quantityPeople": 1,
+      "status": true,
+      "typeRoom": true
+    },
+    {
+      "id": "4b6a",
+      "name": "Phong 2",
+      "quantityBed": 1,
+      "util": [
+        "Dieu Hoa"
+      ],
+      "quantityPeople": 2,
+      "status": true,
+      "typeRoom": true
+    },
+    {
+      "id": "080d",
+      "name": "Phong 1 ",
+      "quantityBed": 2,
+      "util": [
+        "Wifi",
+        "Dieu Hoa",
+        "May Nong Lanh"
+      ],
+      "quantityPeople": 2
+    },
+    {
+      "id": "c879",
+      "name": "Phong 1 ",
+      "quantityBed": 2,
+      "util": [
+        "Wifi",
+        "Dieu Hoa"
+      ],
+      "quantityPeople": 1,
+      "status": true,
+      "typeRoom": true
+    },
+    {
+      "id": "d2dd",
+      "name": "phong 12",
+      "quantityBed": 2,
+      "util": [
+        "Dieu Hoa",
+        "May Nong Lanh"
+      ],
+      "quantityPeople": 2,
+      "status": true,
+      "typeRoom": true
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Áo thun basic",
+      "price": 120000,
+      "image": "https://picsum.photos/seed/shirt/400/300",
+      "description": "Áo thun cotton thoáng mát",
+      "categoryId": "c1",
+      "stock": 120
+    },
+    {
+      "id": "p2",
+      "name": "Quần jean slim",
+      "price": 350000,
+      "image": "https://picsum.photos/seed/jean/400/300",
+      "description": "Denim co giãn nhẹ",
+      "categoryId": "c1",
+      "stock": 80
+    },
+    {
+      "id": "p3",
+      "name": "Giày sneaker",
+      "price": 690000,
+      "image": "https://picsum.photos/seed/shoes/400/300",
+      "description": "Êm ái, bám tốt",
+      "categoryId": "c3",
+      "stock": 60
+    },
+    {
+      "id": "p4",
+      "name": "Túi chéo vải",
+      "price": 220000,
+      "image": "https://picsum.photos/seed/bag/400/300",
+      "description": "Nhỏ gọn, tiện dụng",
+      "categoryId": "c3",
+      "stock": 200
+    },
+    {
+      "id": "p5",
+      "name": "Áo sơ mi kẻ",
+      "price": 260000,
+      "image": "https://picsum.photos/seed/shirt2/400/300",
+      "description": "Form regular, dễ phối",
+      "categoryId": "c1",
+      "stock": 95
+    },
+    {
+      "id": "p6",
+      "name": "Váy midi",
+      "price": 420000,
+      "image": "https://picsum.photos/seed/dress/400/300",
+      "description": "Chất vải nhẹ, thoáng",
+      "categoryId": "c2",
+      "stock": 75
+    },
+    {
+      "id": "p7",
+      "name": "Áo khoác dạ",
+      "price": 850000,
+      "image": "https://picsum.photos/seed/coat/400/300",
+      "description": "Giữ ấm tốt, sang trọng",
+      "categoryId": "c2",
+      "stock": 40
+    },
+    {
+      "id": "p9",
+      "name": "Mũ lưỡi trai",
+      "price": 99000,
+      "image": "https://picsum.photos/seed/cap/400/300",
+      "description": "Chống nắng, phong cách",
+      "categoryId": "c3",
+      "stock": 210
+    },
+    {
+      "id": "p10",
+      "name": "Áo hoodie nỉ",
+      "price": 390000,
+      "image": "https://picsum.photos/seed/hoodie/400/300",
+      "description": "Ấm áp, trẻ trung",
+      "categoryId": "c1",
+      "stock": 65
+    },
+    {
+      "id": "p11",
+      "name": "Quần jogger",
+      "price": 310000,
+      "image": "https://picsum.photos/seed/jogger/400/300",
+      "description": "Thể thao, thoải mái",
+      "categoryId": "c1",
+      "stock": 88
+    },
+    {
+      "id": "p12",
+      "name": "Túi tote canvas",
+      "price": 150000,
+      "image": "https://picsum.photos/seed/tote/400/300",
+      "description": "Thân thiện môi trường",
+      "categoryId": "c3",
+      "stock": 300
+    }
+  ],
+  "categories": [
+    {
+      "id": "c1",
+      "name": "Thời trang nam"
+    },
+    {
+      "id": "c2",
+      "name": "Thời trang nữ"
+    },
+    {
+      "id": "c3",
+      "name": "Phụ kiện"
+    }
+  ],
+  "carts": [
+    {
+      "id": "1",
+      "items": []
+    },
+    {
+      "id": "2",
+      "items": []
+    }
+  ],
+  "orders": [],
+  "banners": [
+    {
+      "id": "b1",
+      "image": "https://picsum.photos/seed/banner1/1200/360",
+      "title": "Giảm giá 50% - Mùa lễ hội"
+    },
+    {
+      "id": "b2",
+      "image": "https://picsum.photos/seed/banner2/1200/360",
+      "title": "Hàng mới về mỗi tuần"
+    }
+  ],
+  "settings": {
+    "currency": "VND",
+    "shopName": "E-Shop Demo"
+  }
+}
